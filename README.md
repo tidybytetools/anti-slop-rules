@@ -78,6 +78,6 @@ QuickCSV cleans messy CSV files from the command line: it fixes broken quotes, t
 
 If you want a checker that gives line numbers, a Claude Code hook, a git hook and a GitHub Action, see the [Anti-Slop Kit](https://tidybyte.gumroad.com/l/anti-slop-kit) ($9). It also has 4 skills, safe automatic word swaps, and 35 tests.
 
-Website: https://tidybytetools.github.io/tools/anti-slop-rules-free/
+Website: https://tidybytetools.com/tools/anti-slop-rules-free/
 
 MIT license. Made by Tidy Byte Tools.

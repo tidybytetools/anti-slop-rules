@@ -1,5 +1,7 @@
 # Anti-Slop Rules
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/tidybytetools/anti-slop-rules/blob/main/LICENSE)
+
 Free plain-writing rules for AI coding agents, so Claude Code, Cursor and Codex write READMEs, docs, commits and PR text in plain words.
 
 They help the agent avoid chatbot openers like `Certainly!`, hype like `blazing fast`, the `It's not X, it's Y` move, em dashes, and emoji at the start of list items.
